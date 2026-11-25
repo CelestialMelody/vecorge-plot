@@ -1,0 +1,18 @@
+# 绘图库的打包元数据和源码映射。文件说明见 doc/mirror/pyproject.toml.md。
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vecorge-plot"
+version = "0.1.0"
+description = "Publication and detailed line plots for measured data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.6"]
+
+[tool.setuptools]
+packages = ["vecorge_plot"]
+
+[tool.setuptools.package-dir]
+vecorge_plot = "src"
