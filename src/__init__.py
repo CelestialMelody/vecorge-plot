@@ -3,6 +3,6 @@
 文件说明见 doc/mirror/src/__init__.py.md。
 """
 
-from .line import Axis, Details, Series, Style, save_line_plot
+from .line import Axis, Details, PlotPanel, Series, Style, save_line_plot, save_two_panel_plot
 
-__all__ = ['Axis', 'Details', 'Series', 'Style', 'save_line_plot']
+__all__ = ['Axis', 'Details', 'PlotPanel', 'Series', 'Style', 'save_line_plot', 'save_two_panel_plot']

@@ -6,12 +6,17 @@
 - `Series.bounds` 传递各点对应的上下界。以下语句把端点转换为 Matplotlib 接收的误差棒长度[^line-source]。
 
 ~~~python
-                low, high = line.bounds
-                below = [value - bound for value, bound in zip(line.values, low, strict=True)]
-                above = [bound - value for value, bound in zip(line.values, high, strict=True)]
+            low, high = line.bounds
+            below = [value - bound for value, bound in zip(line.values, low, strict=True)]
+            above = [bound - value for value, bound in zip(line.values, high, strict=True)]
 ~~~
 
 - 点值为 20、上下界为 18 和 25 时，向下画 2、向上画 5。两端和点值应使用同一单位。显示范围由点值、端点、参考线和调用方给出的轴范围决定[^line-source]。
+
+## 左右子图
+
+- `save_two_panel_plot()` 接收左右两个 `PlotPanel`。每个子图提供自己的横轴、实际绘制位置、系列及标题。`connect=False` 绘制独立点和误差棒，适合尺寸档位等离散条件。
+- 两侧共用纵轴尺度、范围、刻度和图例。指定 `reference_label` 时，同一参考线的说明显示在右图边缘。论文版宽 172 mm、高 70 mm[^line-source]。
 
 ## 版式和导出
 
