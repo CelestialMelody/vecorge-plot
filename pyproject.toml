@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vecorge-plot"
-version = "0.1.0"
-description = "Publication and detailed line plots for measured data"
+version = "0.2.0"
+description = "Publication and detailed plots for measured data"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["matplotlib>=3.6"]

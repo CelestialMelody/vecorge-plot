@@ -3,7 +3,7 @@
 ## 发行名与源码
 
 - setuptools 从 `src/` 组装 Python 包。发行名为 `vecorge-plot`，导入名为 `vecorge_plot`，声明的依赖为 Python 3.11 和 Matplotlib 3.6 或更新版本[^packaging]。
-- 以下配置把两个源码文件放在已安装包的 `vecorge_plot/` 下。安装后可从[公开入口](src/__init__.py.md)核对导入名称。
+- 以下配置把各源码模块放在已安装包的 `vecorge_plot/` 下。安装后可从[公开入口](src/__init__.py.md)核对导入名称。
 
 ~~~toml
 [tool.setuptools.package-dir]

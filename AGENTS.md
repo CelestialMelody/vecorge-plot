@@ -1,6 +1,6 @@
 # vecorge-plot 协作规则
 
-- 接入或修改折线图、误差棒、论文版和详版及导出格式时，使用本库的 [vecorge-plot 技能](.agents/skills/vecorge-plot/SKILL.md)。
+- 接入或修改折线、双子图、分组点图、热力图及导出格式时，使用本库的 [vecorge-plot 技能](.agents/skills/vecorge-plot/SKILL.md)。
 - 从库源码构建并安装后，运行[合成示例](doc/integration.md#运行合成示例)，检查两种版式和三种格式。涉及调用方的可见行为时，从对应项目入口核对一次实际重绘。
 - 调用项目负责指标、单位、统计方法及数据。示例使用合成数据说明库接口。
 
